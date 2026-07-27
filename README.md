@@ -1,24 +1,31 @@
 # Hi, I'm Susan Bemsen 👋
 
-## About Me
+I am an Operations & Business Operations professional building skills at the intersection of business, data, and technology.
 
-I'm an Operations and Business Operations professional with experience in procurement, compliance, workflow coordination, and executive support.
+## Background
 
-I'm currently learning:
+Experience in:
+- Business Operations
+- Procurement
+- Vendor Management
+- Process Improvement
+- Compliance
+- Workflow Coordination
+
+## Currently Learning
+
 - Python
 - Data Analytics
-- Machine Learning
+- SQL
 - Generative AI
-
-## Interests
-
-- Business Operations
-- Process Improvement
-- AI for Operations
-- Data Analytics
 - Automation
+- Git & GitHub
 
-## Connect with Me
+## Focus Areas
 
-- LinkedIn: https://linkedin.com/in/susanbemsen## Hi there 👋
+- AI-enabled operations
+- Business intelligence
+- Process automation
+- Data-driven decision making
 
+My goal is to combine operational expertise with technology to create practical solutions that improve efficiency.
