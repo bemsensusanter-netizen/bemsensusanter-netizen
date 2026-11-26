@@ -19,7 +19,7 @@
 ---
 
 ### 📫 Connect With Me
-* **LinkedIn:** [://linkedin.com](https://www.://linkedin.com)
+* **LinkedIn:** https://www.linkedin.com/in/susanbemsen
 * **Email:** bemsensusanter@gmail.com
 * **Location:** Abuja, Nigeria (Open to Global Remote & International Opportunities)
 
